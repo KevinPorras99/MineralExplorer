@@ -1,0 +1,5 @@
+{
+  "name": "Mineral Explorer",
+  "description": "An interactive web application that allows users to explore various minerals. Using Gemini, it provides detailed information and generates realistic images of specified minerals.",
+  "requestFramePermissions": []
+}
